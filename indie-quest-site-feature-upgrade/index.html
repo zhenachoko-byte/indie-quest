@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="INDIE QUESTは、知る人ぞ知るインディーゲームの攻略・攻略メモを集めたゲームガイドサイトです。">
+  <title>INDIE QUEST | 小さなゲームの、大きな発見。</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="announcement">INDIE GAME GUIDE / インディーゲーム攻略ガイド</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="INDIE QUEST ホーム">
+      <span class="brand-mark">IQ</span>
+      <span><b>INDIE QUEST</b><small>DISCOVER YOUR NEXT QUEST</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="メニューを開く" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#games">ゲームを探す</a>
+      <a href="#latest">最新ガイド</a>
+      <a href="#about">このサイトについて</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="eyebrow"><i></i> YOUR NEXT ADVENTURE STARTS HERE</span>
+        <h1>小さなゲームの、<br><em>大きな発見。</em></h1>
+        <p>まだ知られていない名作も、攻略のヒントも。<br>INDIE QUESTで、次の冒険を見つけよう。</p>
+        <a class="primary-button" href="#games">ゲームを探す <span>↗</span></a>
+      </div>
+      <div class="hero-art" aria-label="ゲームの冒険をイメージした装飾">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="planet">✦</div><div class="pixel p1"></div><div class="pixel p2"></div>
+        <div class="art-label">FIND<br><b>NEW</b><br>WORLDS.</div>
+      </div>
+      <div class="hero-bottom"><span>EST. 2026</span><span>GUIDES FOR CURIOUS PLAYERS</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <div><span class="section-kicker">ABOUT INDIE QUEST</span><h2>まだ知らない面白さに、<br>出会うためのガイド。</h2></div>
+      <p>話題作だけじゃない。個人制作の作品や、知る人ぞ知るシミュレーションゲームまで。プレイ中に迷ったときに役立つ情報を、わかりやすくまとめていきます。</p>
+    </section>
+
+    <section class="games-section section-wrap" id="games">
+      <div class="section-heading">
+        <div><span class="section-kicker">EXPLORE GAMES</span><h2>ゲームを探す<span class="heading-dot">.</span></h2></div>
+        <span class="result-count" id="resultCount">03 TITLES</span>
+      </div>
+      <div class="toolbar toolbar-expanded">
+        <form class="search-box" id="searchForm"><span>⌕</span><input id="searchInput" type="search" placeholder="世界中のゲームを検索..." aria-label="ゲームを検索"><button type="submit" aria-label="検索">検索</button></form>
+        <div class="browse-controls">
+          <label>ジャンル<select id="genreFilter"><option value="">すべて</option><option value="action">アクション</option><option value="adventure">アドベンチャー</option><option value="indie">インディー</option><option value="role-playing-games-rpg">RPG</option><option value="strategy">ストラテジー</option><option value="shooter">シューティング</option><option value="simulation">シミュレーション</option><option value="puzzle">パズル</option><option value="sports">スポーツ</option><option value="racing">レース</option><option value="platformer">プラットフォーマー</option></select></label>
+          <label>並び順<select id="sortOrder"><option value="-added">人気・追加順</option><option value="-rating">高評価順</option><option value="-released">新作順</option><option value="name">名前順</option></select></label>
+          <button class="filter" id="rankingButton" type="button">★ 人気ランキング</button><button class="filter" id="favoritesToggle" type="button" aria-pressed="false">♡ お気に入り</button>
+        </div>
+      </div>
+      <p class="search-status" id="searchStatus" aria-live="polite">ゲーム名を入力すると、世界中のゲームデータベースから検索します。</p>
+      <div class="game-grid" id="gameGrid">
+        <article class="game-card" data-category="simulation" data-search="cup and counter カップ アンド カウンター シミュレーション 経営">
+          <div class="game-visual visual-cup"><span class="visual-tag">SIMULATION</span><div class="cup-icon">☕</div><span class="visual-number">01</span></div>
+          <div class="game-info"><div class="meta"><span>SIMULATION</span><span>GUIDE 01</span></div><h3>Cup and Counter</h3><p>小さなカフェを切り盛りする、カジュアル経営シミュレーション。</p><button class="text-link guide-open" data-guide="cup">攻略ガイドを見る <span>↗</span></button></div>
+        </article>
+        <article class="game-card" data-category="simulation" data-search="shipping store simulator 2037 シッピング ストア シミュレーター 配送 店舗">
+          <div class="game-visual visual-shipping"><span class="visual-tag">SIMULATION</span><div class="shipping-icon">▣</div><span class="visual-number">02</span></div>
+          <div class="game-info"><div class="meta"><span>SIMULATION</span><span>GUIDE 02</span></div><h3>Shipping Store Simulator 2037</h3><p>配送ショップを運営し、注文と店舗を管理するシミュレーター。</p><button class="text-link guide-open" data-guide="shipping">攻略ガイドを見る <span>↗</span></button></div>
+        </article>
+        <article class="game-card" data-category="adventure" data-search="超大発掘 ちょうだいはっくつ 発掘 探索 アドベンチャー">
+          <div class="game-visual visual-dig"><span class="visual-tag">ADVENTURE</span><div class="dig-icon">✧</div><span class="visual-number">03</span></div>
+          <div class="game-info"><div class="meta"><span>ADVENTURE</span><span>GUIDE 03</span></div><h3>超大発掘</h3><p>地中に眠るものを掘り当てる、探索・発掘系ゲーム。</p><button class="text-link guide-open" data-guide="dig">攻略ガイドを見る <span>↗</span></button></div>
+        </article>
+      </div>
+      <div class="empty-state" id="emptyState" hidden>該当するゲームが見つかりませんでした。別のキーワードで試してください。</div>
+      <div class="load-more-wrap"><button class="filter" id="loadMore" hidden>もっと見る</button></div>
+      <p class="rawg-credit" id="rawgCredit" hidden>Game data and images provided by <a href="https://rawg.io/" target="_blank" rel="noopener noreferrer">RAWG</a>.</p>
+    </section>
+
+    <section class="latest-section" id="latest">
+      <div class="section-wrap latest-inner">
+        <div><span class="section-kicker">LATEST GUIDE</span><h2>攻略のヒントを、<br>ここから。</h2><p>ゲームごとの基本情報や、初心者向けのポイントを順次追加していきます。</p></div>
+        <div class="latest-note"><span class="note-icon">✳</span><b>GUIDE LIBRARY</b><p>現在は初期掲載タイトルを準備中。内容はプレイ検証に合わせて更新します。</p><a href="#games">掲載ゲームを見る ↗</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#"><span class="brand-mark">IQ</span><span><b>INDIE QUEST</b><small>DISCOVER YOUR NEXT QUEST</small></span></a>
+    <p>小さなゲームの、大きな発見。</p>
+    <small>© 2026 INDIE QUEST. FAN-MADE GAME GUIDE.</small>
+  </footer>
+
+  <dialog class="guide-dialog" id="detailDialog">
+    <button class="dialog-close" data-close="detailDialog" aria-label="閉じる">×</button>
+    <span class="section-kicker">GAME DETAILS</span>
+    <h2 id="detailTitle">Game title</h2>
+    <div id="detailBody" class="detail-body"></div>
+    <a id="detailRawgLink" class="primary-button" href="#" target="_blank" rel="noopener noreferrer">RAWGで詳細を見る ↗</a>
+  </dialog>
+
+  <dialog class="guide-dialog" id="guideDialog">
+    <button class="dialog-close" id="dialogClose" aria-label="閉じる">×</button>
+    <span class="section-kicker" id="dialogCategory">GAME GUIDE</span>
+    <h2 id="dialogTitle">Game title</h2>
+    <p class="dialog-lead" id="dialogLead"></p>
+    <div class="guide-content" id="dialogContent"></div>
+    <div class="guide-editor">
+      <label for="guideNotes">自分の攻略メモ（このブラウザに保存）</label>
+      <textarea id="guideNotes" rows="5" placeholder="発見した攻略情報、操作のコツ、アイテムの場所などを記録..."></textarea>
+      <button class="primary-button" id="saveGuideNotes" type="button">攻略メモを保存</button>
+      <span id="guideSaveStatus" class="save-status" aria-live="polite"></span>
+    </div>
+    <p class="notice">※RAWGのゲームデータと、ユーザーが記録する攻略メモは別の情報です。攻略内容は実際にプレイして確認した情報を記録してください。</p>
+  </dialog>
+  <script src="js/main.js"></script>
+</body>
+</html>
